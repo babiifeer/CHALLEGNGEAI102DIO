@@ -1,0 +1,83 @@
+# 🛡️ Análise Automatizada de Documentos com Azure AI
+
+Este projeto apresenta uma solução de **análise automatizada de documentos** utilizando os serviços do **Azure AI**, com foco em:
+
+- **Identificação de padrões de fraude**
+- **Validação de autenticidade documental**
+- **Aumento da segurança em processos empresariais**
+
+## 🚀 Objetivo
+
+Garantir maior confiabilidade no processamento de documentos sensíveis, automatizando a verificação de autenticidade e a detecção de possíveis fraudes em transações e operações corporativas.
+
+## 🧠 Tecnologias Utilizadas
+
+- **Azure Form Recognizer** (análise de documentos)
+- **Azure Cognitive Services** (visão computacional e linguagem)
+- **Azure Functions** (processamento serverless)
+- **Azure Blob Storage** (armazenamento de documentos)
+- **Azure Key Vault** (segurança de credenciais)
+- **Azure Monitor** (logs e métricas)
+- **Python / Node.js** (linguagem da função)
+
+## 🗂️ Estrutura do Projeto
+
+```
+/src
+  └── document_analysis_function/
+      ├── main.py
+      ├── requirements.txt
+      └── config.json
+/documents
+  └── input/
+  └── output/
+infra/
+  └── bicep/terraform/arm-templates
+README.md
+```
+
+## ⚙️ Funcionalidades
+
+- Upload de documentos em `.pdf`, `.jpg`, `.png`, `.docx`
+- Extração de informações estruturadas com Azure Form Recognizer
+- Validação de campos obrigatórios e consistência de dados
+- Detecção de padrões suspeitos com regras e modelos de IA
+- Armazenamento seguro e versionamento
+- Geração de relatórios de conformidade
+
+## 🧪 Como Executar Localmente
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/azure-ai-doc-analysis.git
+   cd azure-ai-doc-analysis
+   ```
+
+2. Configure as variáveis de ambiente:
+   - `AZURE_FORM_RECOGNIZER_KEY`
+   - `AZURE_FORM_RECOGNIZER_ENDPOINT`
+   - `AZURE_STORAGE_CONNECTION_STRING`
+
+3. Instale as dependências:
+   ```bash
+   pip install -r src/document_analysis_function/requirements.txt
+   ```
+
+4. Execute a função localmente:
+   ```bash
+   func start
+   ```
+
+## ☁️ Deploy no Azure
+
+Você pode usar o Azure CLI ou pipelines do Azure DevOps para fazer o deploy da função e dos recursos de infraestrutura. Um exemplo de script Bicep está disponível em `/infra`.
+
+## 📌 Considerações Técnicas
+
+- Pode-se aplicar **modelos personalizados** no Form Recognizer para documentos específicos (ex: contratos, faturas).
+- Regras de validação podem ser definidas por tipo de documento.
+- Logs de auditoria e alertas podem ser integrados ao Azure Monitor e Sentinel.
+
+## 📄 Licença
+
+Este projeto está licenciado sob a [MIT License](LICENSE).
